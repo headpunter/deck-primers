@@ -525,3 +525,17 @@ a:hover { text-decoration-color: var(--brand); }
   color: var(--muted); line-height: 1.3; margin-top: 1px;
 }
 .tray-card.is-reskin .mana { margin-top: 2px; }
+
+/* ————— reskin toggle ————— */
+.badge-skin {
+  cursor: pointer; font-family: var(--ui); background: rgba(0,0,0,.25);
+  border-color: var(--gold-dim); color: var(--gold);
+}
+.badge-skin:hover { background: var(--gold-ghost); }
+.badge-skin[aria-pressed="false"] { color: var(--muted); border-color: var(--line); }
+/* in original mode the sub-line is emptied, so collapse the row back */
+body.show-original .tray-card.is-reskin { align-items: center; }
+body.show-original .tray-card.is-reskin .cname {
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+body.show-original .tray-card .cname-real { display: none; }

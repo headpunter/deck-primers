@@ -152,4 +152,49 @@
       apply();
     });
   }
+
+  /* ———— reskin toggle: flip between the reskin and the real Magic cards ————
+     The page is SERVED in reskin mode, so it is correct with JS disabled; this
+     only ever downgrades to the printed cards on request. */
+  var skinBtn = document.getElementById('skin-toggle');
+  if (skinBtn) {
+    var heroArt = document.querySelector('.hero-art');
+    var KEY = 'skin:' + location.pathname;
+
+    function applySkin(on) {
+      document.body.classList.toggle('show-original', !on);
+      skinBtn.setAttribute('aria-pressed', String(on));
+      var lbl = skinBtn.querySelector('span');
+      if (lbl) lbl.textContent = on ? 'Reskin' : 'Original';
+
+      if (heroArt) {
+        var art = on ? heroArt.getAttribute('data-skin-art') : heroArt.getAttribute('data-orig-art');
+        if (art) heroArt.style.backgroundImage = "url('" + art + "')";
+      }
+      document.querySelectorAll('.cname[data-skin]').forEach(function (el) {
+        var skin = el.getAttribute('data-skin'), real = el.getAttribute('data-real');
+        el.firstChild.nodeValue = on ? skin : real;
+        var sub = el.querySelector('.cname-real');
+        if (sub) sub.textContent = on ? real : '';
+      });
+      // popovers read cards[name].img, so repoint it at the chosen printing
+      Object.keys(cards).forEach(function (n) {
+        var d = cards[n];
+        if (!d || !d.orig) return;
+        if (!d._skin) d._skin = d.img;
+        d.img = on ? d._skin : d.orig;
+      });
+      if (current) showPop(current, pop && pop.hasAttribute('data-touch'));
+    }
+
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) { }
+    applySkin(saved !== 'original');
+
+    skinBtn.addEventListener('click', function () {
+      var next = skinBtn.getAttribute('aria-pressed') !== 'true';
+      applySkin(next);
+      try { localStorage.setItem(KEY, next ? 'reskin' : 'original'); } catch (e) { }
+    });
+  }
 })();
