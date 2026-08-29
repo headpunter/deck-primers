@@ -539,3 +539,17 @@ body.show-original .tray-card.is-reskin .cname {
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 body.show-original .tray-card .cname-real { display: none; }
+
+/* ————— partner commanders: two art layers, diagonally blended ————— */
+/* Second layer fades in across the middle so a partner pair reads as one
+   image. A single-commander deck emits one layer and none of this applies. */
+.hero-art + .hero-art,
+.tile-layer + .tile-layer {
+  -webkit-mask-image: linear-gradient(102deg, transparent 34%, #000 64%);
+          mask-image: linear-gradient(102deg, transparent 34%, #000 64%);
+}
+.tile-art { position: relative; overflow: hidden; }
+.tile-layer {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center 30%;
+}

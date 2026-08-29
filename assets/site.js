@@ -158,7 +158,7 @@
      only ever downgrades to the printed cards on request. */
   var skinBtn = document.getElementById('skin-toggle');
   if (skinBtn) {
-    var heroArt = document.querySelector('.hero-art');
+    var heroArts = document.querySelectorAll('.hero-art[data-skin-art]');
     var KEY = 'skin:' + location.pathname;
 
     function applySkin(on) {
@@ -167,10 +167,10 @@
       var lbl = skinBtn.querySelector('span');
       if (lbl) lbl.textContent = on ? 'Reskin' : 'Original';
 
-      if (heroArt) {
-        var art = on ? heroArt.getAttribute('data-skin-art') : heroArt.getAttribute('data-orig-art');
-        if (art) heroArt.style.backgroundImage = "url('" + art + "')";
-      }
+      heroArts.forEach(function (el) {
+        var art = on ? el.getAttribute('data-skin-art') : el.getAttribute('data-orig-art');
+        if (art) el.style.backgroundImage = "url('" + art + "')";
+      });
       document.querySelectorAll('.cname[data-skin]').forEach(function (el) {
         var skin = el.getAttribute('data-skin'), real = el.getAttribute('data-real');
         el.firstChild.nodeValue = on ? skin : real;
