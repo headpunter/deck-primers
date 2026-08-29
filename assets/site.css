@@ -512,3 +512,16 @@ a:hover { text-decoration-color: var(--brand); }
 }
 .reskin-credits p { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
 .reskin-credits a { color: var(--gold); }
+
+/* ————— reskinned decklist rows ————— */
+/* Mirrors the physical proxy: skin name on top, real name beneath in italics.
+   Not a hover tooltip — there is no hover on the phone this gets read on. */
+.tray-card.is-reskin { align-items: flex-start; }
+.tray-card.is-reskin .cname {
+  white-space: normal; overflow: visible; text-overflow: clip;
+}
+.tray-card .cname-real {
+  display: block; font-size: 11px; font-style: italic;
+  color: var(--muted); line-height: 1.3; margin-top: 1px;
+}
+.tray-card.is-reskin .mana { margin-top: 2px; }
