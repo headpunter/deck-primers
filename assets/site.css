@@ -499,3 +499,17 @@ a:hover { text-decoration-color: var(--brand); }
   .tile:hover { transform: none; }
   .tile:hover .tile-art { transform: none; }
 }
+
+/* ————— reskin art credits ————— */
+.reskin-credits {
+  margin: 42px 0 8px; padding: 18px 20px;
+  border: 1px solid var(--line); border-radius: 10px;
+  background: rgba(0,0,0,.22);
+}
+.reskin-credits h2 {
+  font-family: var(--ui); font-size: 12px; font-weight: 600;
+  letter-spacing: .18em; text-transform: uppercase; color: var(--muted);
+  margin: 0 0 8px; border: 0; padding: 0;
+}
+.reskin-credits p { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
+.reskin-credits a { color: var(--gold); }
