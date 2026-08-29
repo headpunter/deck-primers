@@ -486,7 +486,9 @@ a:hover { text-decoration-color: var(--brand); }
 .tile-oneliner {
   margin: 0; font-style: italic; font-size: .92rem; line-height: 1.55;
   color: var(--muted);
-  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  /* 6 lines, not 3: ten of the authored one-liners ran 4-6 lines and were being
+     silently truncated on the shelf. The clamp stays as a backstop only. */
+  display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden;
 }
 .shelf-foot { text-align: center; padding: 0 20px 44px; }
 .shelf-foot p { font-family: var(--ui); font-size: 12.5px; color: var(--faint); }
@@ -552,4 +554,10 @@ body.show-original .tray-card .cname-real { display: none; }
 .tile-layer {
   position: absolute; inset: 0;
   background-size: cover; background-position: center 30%;
+}
+
+/* Narrow tiles wrap to more lines; Bumbleflower and Omnath need a seventh on a
+   phone. Same intent as the 6-line clamp — the clamp is a backstop, not a crop. */
+@media (max-width: 600px) {
+  .tile-oneliner { -webkit-line-clamp: 7; }
 }
