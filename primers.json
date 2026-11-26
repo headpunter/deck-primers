@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-11-19T00:48:01.126Z",
+  "generated_at": "2026-11-26T07:30:40.701Z",
   "primers": [
     {
       "archidekt_id": "20304983",
       "slug": "20304983_niv_mizzet_parun",
       "deck_name": "Niv-Mizzet, Parun",
-      "updated_at": "2026-11-18T23:23:44Z",
+      "updated_at": "2026-11-26T06:28:02Z",
       "published": true,
       "short_id": "004",
       "url": "https://decks.nerdtropy.com/004/"
+    },
+    {
+      "archidekt_id": "20317934",
+      "slug": "20317934_giada_font_of_hope",
+      "deck_name": "Giada, Font of Hope",
+      "updated_at": "2026-11-26T06:47:28Z",
+      "published": true,
+      "short_id": null,
+      "url": null
+    },
+    {
+      "archidekt_id": "20317943",
+      "slug": "20317943_krenko_mob_boss",
+      "deck_name": "Krenko, Mob Boss",
+      "updated_at": "2026-11-26T06:42:07Z",
+      "published": true,
+      "short_id": null,
+      "url": null
     },
     {
       "archidekt_id": "20351108",
@@ -32,7 +50,7 @@
       "archidekt_id": "20391720",
       "slug": "20391720_borborygmos_enraged",
       "deck_name": "Borborygmos Enraged",
-      "updated_at": "2026-11-18T23:32:57Z",
+      "updated_at": "2026-11-26T07:06:30Z",
       "published": true,
       "short_id": "012",
       "url": "https://decks.nerdtropy.com/012/"
@@ -41,7 +59,7 @@
       "archidekt_id": "20433929",
       "slug": "20433929_flubs_the_fool",
       "deck_name": "Flubs, the Fool",
-      "updated_at": "2026-11-18T23:32:57Z",
+      "updated_at": "2026-11-26T06:32:54Z",
       "published": true,
       "short_id": "013",
       "url": "https://decks.nerdtropy.com/013/"
@@ -68,16 +86,25 @@
       "archidekt_id": "21546470",
       "slug": "21546470_witherbloom_the_balancer",
       "deck_name": "Witherbloom, the Balancer",
-      "updated_at": "2026-11-18T23:52:09Z",
+      "updated_at": "2026-11-26T07:06:30Z",
       "published": true,
       "short_id": "020",
       "url": "https://decks.nerdtropy.com/020/"
     },
     {
+      "archidekt_id": "24200357",
+      "slug": "24200357_bruce_banner",
+      "deck_name": "Bruce Banner",
+      "updated_at": "2026-11-26T06:42:07Z",
+      "published": true,
+      "short_id": null,
+      "url": null
+    },
+    {
       "archidekt_id": "24232724",
       "slug": "24232724_hearthhull_the_worldseed",
       "deck_name": "Hearthhull, the Worldseed",
-      "updated_at": "2026-11-18T23:32:57Z",
+      "updated_at": "2026-11-26T07:06:30Z",
       "published": true,
       "short_id": "021",
       "url": "https://decks.nerdtropy.com/021/"
@@ -113,7 +140,7 @@
       "archidekt_id": "25358306",
       "slug": "25358306_eriette_of_the_charmed_apple",
       "deck_name": "Eriette of the Charmed Apple",
-      "updated_at": "2026-11-18T23:35:21Z",
+      "updated_at": "2026-11-26T06:42:06Z",
       "published": true,
       "short_id": "015",
       "url": "https://decks.nerdtropy.com/015/"
@@ -122,7 +149,7 @@
       "archidekt_id": "25358307",
       "slug": "25358307_ghazghkull_prophet_of_the_waaagh",
       "deck_name": "Ghazghkull Thraka",
-      "updated_at": "2026-09-03T05:41:57Z",
+      "updated_at": "2026-11-26T06:44:05Z",
       "published": true,
       "short_id": "018",
       "url": "https://decks.nerdtropy.com/018/"
@@ -131,7 +158,7 @@
       "archidekt_id": "25358309",
       "slug": "25358309_magnus_the_red",
       "deck_name": "Magnus the red",
-      "updated_at": "2026-11-18T23:23:44Z",
+      "updated_at": "2026-11-26T06:44:17Z",
       "published": true,
       "short_id": "019",
       "url": "https://decks.nerdtropy.com/019/"
@@ -140,7 +167,7 @@
       "archidekt_id": "25358311",
       "slug": "25358311_sythis_harvest_s_hand",
       "deck_name": "Sythis, Harvest's Hand",
-      "updated_at": "2026-09-04T04:12:31Z",
+      "updated_at": "2026-11-26T06:46:08Z",
       "published": false,
       "short_id": "003",
       "url": "https://decks.nerdtropy.com/003/"
@@ -158,7 +185,7 @@
       "archidekt_id": "25358317",
       "slug": "25358317_zur_the_enchanter",
       "deck_name": "Zur the Enchanter",
-      "updated_at": "2026-08-29T00:08:04Z",
+      "updated_at": "2026-11-26T06:46:17Z",
       "published": true,
       "short_id": "001",
       "url": "https://decks.nerdtropy.com/001/"
@@ -167,7 +194,7 @@
       "archidekt_id": "25358319",
       "slug": "25358319_the_ur_dragon",
       "deck_name": "The Ur-Dragon",
-      "updated_at": "2026-11-18T23:26:05Z",
+      "updated_at": "2026-11-26T06:46:23Z",
       "published": true,
       "short_id": "007",
       "url": "https://decks.nerdtropy.com/007/"
@@ -185,7 +212,7 @@
       "archidekt_id": "25358325",
       "slug": "25358325_marneus_calgar",
       "deck_name": "Marneus Calgar",
-      "updated_at": "2026-11-18T23:47:47Z",
+      "updated_at": "2026-11-26T07:06:30Z",
       "published": true,
       "short_id": "010",
       "url": "https://decks.nerdtropy.com/010/"
@@ -194,7 +221,7 @@
       "archidekt_id": "25358330",
       "slug": "25358330_cedh_1_niv_parun_uzi",
       "deck_name": "CEDH 1 Niv Parun uzi",
-      "updated_at": "2026-07-02T03:03:02Z",
+      "updated_at": "2026-11-26T06:51:03Z",
       "published": false,
       "short_id": null,
       "url": null
@@ -212,7 +239,7 @@
       "archidekt_id": "25358335",
       "slug": "25358335_omnath_locus_of_rage",
       "deck_name": "Omnath, Locus of Rage",
-      "updated_at": "2026-11-18T23:32:57Z",
+      "updated_at": "2026-11-26T07:06:30Z",
       "published": true,
       "short_id": "002",
       "url": "https://decks.nerdtropy.com/002/"
@@ -221,19 +248,73 @@
       "archidekt_id": "25398814",
       "slug": "25398814_bryce_crescent_city_reskin",
       "deck_name": "Bryce: Crescent City reskin",
-      "updated_at": "2026-11-18T23:41:48Z",
+      "updated_at": "2026-11-26T07:06:30Z",
       "published": true,
       "short_id": "024",
       "url": "https://decks.nerdtropy.com/024/"
     },
     {
+      "archidekt_id": "25439903",
+      "slug": "25439903_kratos_and_atreus",
+      "deck_name": "Kratos and Atreus",
+      "updated_at": "2026-11-26T06:44:34Z",
+      "published": true,
+      "short_id": null,
+      "url": null
+    },
+    {
       "archidekt_id": "25542526",
       "slug": "25542526_big_dawg_smawg",
       "deck_name": "Big dawg smawg",
-      "updated_at": "2026-11-18T23:23:44Z",
+      "updated_at": "2026-11-26T06:56:43Z",
       "published": true,
       "short_id": "025",
       "url": "https://decks.nerdtropy.com/025/"
+    },
+    {
+      "archidekt_id": "26153079",
+      "slug": "26153079_tergrid",
+      "deck_name": "Tergrid",
+      "updated_at": "2026-11-26T06:42:07Z",
+      "published": true,
+      "short_id": null,
+      "url": null
+    },
+    {
+      "archidekt_id": "26333989",
+      "slug": "26333989_yshtola",
+      "deck_name": "Yshtola",
+      "updated_at": "2026-11-26T06:47:28Z",
+      "published": true,
+      "short_id": null,
+      "url": null
+    },
+    {
+      "archidekt_id": "26790243",
+      "slug": "26790243_ghost_of_niv_mizzet_future",
+      "deck_name": "Ghost of Niv Mizzet Future",
+      "updated_at": "2026-11-26T06:44:34Z",
+      "published": true,
+      "short_id": null,
+      "url": null
+    },
+    {
+      "archidekt_id": "26798184",
+      "slug": "26798184_geralt_of_rivia_chevill",
+      "deck_name": "Geralt of Rivia (Chevill)",
+      "updated_at": "2026-11-26T06:47:28Z",
+      "published": true,
+      "short_id": null,
+      "url": null
+    },
+    {
+      "archidekt_id": "26933046",
+      "slug": "26933046_omnath_locus_of_the_void",
+      "deck_name": "Omnath, locus of the void",
+      "updated_at": "2026-11-26T06:44:34Z",
+      "published": true,
+      "short_id": null,
+      "url": null
     }
   ]
 }
