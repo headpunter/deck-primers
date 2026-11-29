@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:55:59.732Z",
+  "generated_at": "2026-11-29T21:08:13.568Z",
   "primers": [
     {
       "archidekt_id": "20304983",
@@ -78,7 +78,7 @@
       "slug": "21316419_gishath_sun_s_avatar",
       "deck_name": "Gishath, Sun's Avatar",
       "updated_at": "2026-09-03T05:33:40Z",
-      "published": true,
+      "published": false,
       "short_id": "017",
       "url": "https://decks.nerdtropy.com/017/"
     },
@@ -303,7 +303,7 @@
       "slug": "26798184_geralt_of_rivia_chevill",
       "deck_name": "Geralt of Rivia (Chevill)",
       "updated_at": "2026-11-26T06:47:28Z",
-      "published": true,
+      "published": false,
       "short_id": "033",
       "url": "https://decks.nerdtropy.com/033/"
     },
